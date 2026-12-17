@@ -1,0 +1,21 @@
+{
+  "name": "dacota",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight Git release CLI with GitHub Actions and asset verification",
+  "license": "MIT",
+  "bin": {
+    "dacota": "bin/dacota.mjs"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "check": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "vitest": "^5.0.3"
+  }
+}
